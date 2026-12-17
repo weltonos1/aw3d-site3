@@ -1,0 +1,93 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050B14" />
+      <stop offset="50%" stop-color="#0A1628" />
+      <stop offset="100%" stop-color="#050B14" />
+    </linearGradient>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF" />
+      <stop offset="50%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#00D4FF" />
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00D4FF" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <radialGradient id="glow1" cx="20%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#00D4FF" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="80%" cy="80%" r="50%">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGrad)" />
+
+  <!-- Mesh gradient glows -->
+  <ellipse cx="240" cy="126" rx="400" ry="300" fill="url(#glow1)" />
+  <ellipse cx="960" cy="504" rx="400" ry="300" fill="url(#glow2)" />
+
+  <!-- Grid pattern -->
+  <g stroke="#00D4FF" stroke-width="0.5" opacity="0.03">
+    <line x1="0" y1="0" x2="1200" y2="0" />
+    <line x1="0" y1="60" x2="1200" y2="60" />
+    <line x1="0" y1="120" x2="1200" y2="120" />
+    <line x1="0" y1="180" x2="1200" y2="180" />
+    <line x1="0" y1="240" x2="1200" y2="240" />
+    <line x1="0" y1="300" x2="1200" y2="300" />
+    <line x1="0" y1="360" x2="1200" y2="360" />
+    <line x1="0" y1="420" x2="1200" y2="420" />
+    <line x1="0" y1="480" x2="1200" y2="480" />
+    <line x1="0" y1="540" x2="1200" y2="540" />
+    <line x1="0" y1="600" x2="1200" y2="600" />
+    <line x1="0" y1="0" x2="0" y2="630" />
+    <line x1="60" y1="0" x2="60" y2="630" />
+    <line x1="120" y1="0" x2="120" y2="630" />
+    <line x1="180" y1="0" x2="180" y2="630" />
+    <line x1="240" y1="0" x2="240" y2="630" />
+    <line x1="300" y1="0" x2="300" y2="630" />
+    <line x1="360" y1="0" x2="360" y2="630" />
+    <line x1="420" y1="0" x2="420" y2="630" />
+    <line x1="480" y1="0" x2="480" y2="630" />
+    <line x1="540" y1="0" x2="540" y2="630" />
+    <line x1="600" y1="0" x2="600" y2="630" />
+    <line x1="660" y1="0" x2="660" y2="630" />
+    <line x1="720" y1="0" x2="720" y2="630" />
+    <line x1="780" y1="0" x2="780" y2="630" />
+    <line x1="840" y1="0" x2="840" y2="630" />
+    <line x1="900" y1="0" x2="900" y2="630" />
+    <line x1="960" y1="0" x2="960" y2="630" />
+    <line x1="1020" y1="0" x2="1020" y2="630" />
+    <line x1="1080" y1="0" x2="1080" y2="630" />
+    <line x1="1140" y1="0" x2="1140" y2="630" />
+  </g>
+
+  <!-- Logo symbol -->
+  <g transform="translate(600, 220)" filter="drop-shadow(0 0 20px rgba(0, 212, 255, 0.6))">
+    <path d="M0 -60 C-40 -60 -30 -40 -30 -20 C-30 -5 -20 5 -10 15 C0 20 10 15 20 10 C30 5 40 -5 40 -20 C40 -40 30 -60 0 -60 Z" stroke="url(#logoGrad)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M0 60 C40 60 30 40 30 20 C30 5 20 -5 10 -15 C0 -20 -10 -15 -20 -10 C-30 -5 -40 5 -40 20 C-40 40 -30 60 0 60 Z" stroke="url(#logoGrad)" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+    <line x1="0" y1="-60" x2="0" y2="60" stroke="#00D4FF" stroke-width="1.5" stroke-dasharray="8,8" opacity="0.5" />
+    <line x1="-30" y1="-20" x2="30" y2="-20" stroke="#10B981" stroke-width="1.5" stroke-dasharray="8,8" opacity="0.5" />
+    <circle cx="0" cy="-60" r="4" fill="#00D4FF" />
+    <circle cx="0" cy="60" r="4" fill="#10B981" />
+  </g>
+
+  <!-- Title -->
+  <text x="600" y="380" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="800" font-size="56" fill="url(#textGrad)">
+    AW3D
+  </text>
+
+  <!-- Subtitle -->
+  <text x="600" y="450" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="400" font-size="24" fill="#E2E8F0" opacity="0.8">
+    Arte de criar em 3D
+  </text>
+
+  <!-- Tagline -->
+  <text x="600" y="500" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="500" font-size="18" fill="#00D4FF" opacity="0.9">
+    Impressão 3D Personalizada • Colecionáveis • Decoração
+  </text>
+</svg>

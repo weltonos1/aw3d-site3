@@ -1,0 +1,12 @@
+# AW3D - Robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://aw3d.com.br/sitemap.xml
+
+# Host
+Host: https://aw3d.com.br
+
+# Crawl-delay
+Crawl-delay: 10
